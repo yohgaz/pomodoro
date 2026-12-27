@@ -86,7 +86,7 @@ const MIME = {
     '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
     '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg',
     '.gif': 'image/gif', '.webp': 'image/webp', '.ico': 'image/x-icon', '.webmanifest': 'application/manifest+json',
-    '.md': 'text/markdown; charset=utf-8', '.mp3': 'audio/mpeg', '.woff2': 'font/woff2', '.pdf': 'application/pdf'
+    '.md': 'text/markdown; charset=utf-8', '.mp3': 'audio/mpeg', '.woff2': 'font/woff2', '.ttf': 'font/ttf', '.pdf': 'application/pdf'
 };
 
 function send(res, status, body, headers = {}) {

@@ -5,6 +5,14 @@ Règles générales : voir `CLAUDE.md`.
 
 ---
 
+## 2026-12-27 · PC Windows — nouvelle police : Sofia Sans
+**Demande de Yohann** (tous ses projets) : Sofia Sans pour le texte, Sofia Sans Extra Condensed en majuscules pour les titres principaux, sans rien rapetisser.
+**Ce qui a changé :** `public/fonts/` et `docs/fonts/` (polices libres OFL), `public/theme.css` (`--font`, `--font-une`, titres de page), liens Google « Nunito » retirés des pages, widget des tâches du chat, type `.ttf` dans `server.js`, cache hors ligne de l’iPhone (`docs/sw.js`).
+**À faire côté Mac :** `git pull` puis `./scripts/mac/redemarrer.sh`, recharger les calques dans Émilae Studio. La future app Apple doit prendre les mêmes polices.
+**Reste côté PC :** les quelques textes de la fenêtre Windows native (`windows/`) sont encore en Nunito (il faut des fichiers de police par graisse).
+
+---
+
 ## 2026-10-28 · MacBook — synchro du Mac réparée
 **Cause réelle côté Mac :** ce n'était pas le jeton. Le `config.json` du Mac n'avait **aucun bloc `sync`** (ni `remote`, ni `enabled`) : serveur en mode « local », dossier `data` sans remote, donc jamais rien envoyé (commits locaux « Mac.lan » depuis le 26/10). Le trousseau macOS donne bien accès à `pomodoro-data` : aucun jeton dans `config.json`.
 **Ce qui a changé** (Mac uniquement, `config.json` n'est pas versionné)

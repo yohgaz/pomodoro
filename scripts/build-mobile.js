@@ -13,6 +13,9 @@ for (const f of ['theme.css', 'editor.css', 'icon.svg']) {
     fs.copyFileSync(path.join(ROOT, 'public', f), path.join(DOCS, f));
 }
 
+// Les polices du thème.
+fs.cpSync(path.join(ROOT, 'public', 'fonts'), path.join(DOCS, 'fonts'), { recursive: true });
+
 // lib/markdown-file.js (CommonJS) → docs/md.js (module ES)
 let md = fs.readFileSync(path.join(ROOT, 'lib', 'markdown-file.js'), 'utf8');
 md = md.replace(/module\.exports\s*=\s*\{([^}]*)\};?\s*$/, 'export {$1};\n');

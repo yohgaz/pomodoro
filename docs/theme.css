@@ -1,3 +1,8 @@
+/* Police commune aux applications de Yohann : Sofia Sans (texte) et Sofia Sans Extra Condensed (titres principaux),
+   libres (OFL, fonts/OFL.txt). size-adjust compense sa petite taille : aucun texte ne rapetisse. */
+@font-face { font-family: 'Sofia Sans'; font-weight: 100 900; font-display: swap; size-adjust: 106%; src: url('fonts/sofia-sans.ttf') format('truetype'); }
+@font-face { font-family: 'Sofia Sans Extra Condensed'; font-weight: 100 900; font-display: swap; size-adjust: 109%; src: url('fonts/sofia-sans-extra-condensed.ttf') format('truetype'); }
+
 /* Pomodoro — jetons de design partagés (espace de notes, overlays, mobile).
    Palette reprise du pack de stream Emilae : nuit bleutée, orange braise,
    menthe, or. */
@@ -29,7 +34,8 @@
     --shadow-sm: 0 4px 14px rgba(0, 0, 0, .3);
     --radius: 14px;
     --radius-sm: 9px;
-    --font: 'Nunito', 'Avenir Next', 'Segoe UI', system-ui, sans-serif;
+    --font: 'Sofia Sans', 'Avenir Next', 'Segoe UI', system-ui, sans-serif;
+    --font-une: 'Sofia Sans Extra Condensed', 'Sofia Sans', 'Segoe UI', system-ui, sans-serif;
     --font-mono: 'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, monospace;
 
     /* éditeur */
@@ -76,3 +82,10 @@
     --ed-tag: #C9461F;
     color-scheme: light;
 }
+
+/* Titres principaux : condensé, en majuscules (le reste reste en largeur normale). */
+:root .wide-head h1, :root .db-head h1, :root .rc-hero h1 { font-family: var(--font-une); font-weight: 800; text-transform: uppercase; }
+:root .wide-head h1 { font-size: 32px; }
+:root .db-head h1 { font-size: 34px; }
+:root .rc-hero h1 { font-size: 44px; }
+:root .cal-page .wide-head h1 { text-transform: none; }
